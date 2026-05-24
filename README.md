@@ -35,8 +35,7 @@ cp .env.example .env                # RD_APP_KEY für den LSEG-Workspace eintrag
 ```
 
 `pip install -e .` macht die beiden Pakete `data_pipeline` und `welch` projektweit
-importierbar — die Skripte und das Notebook funktionieren danach ohne
-`sys.path`-Anpassungen.
+importierbar. Die Skripte funktionieren danach ohne `sys.path`-Anpassungen.
 
 ## Reproduktion
 
