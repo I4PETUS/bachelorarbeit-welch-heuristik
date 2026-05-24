@@ -85,13 +85,3 @@ Repo eingecheckt; das Notebook bezieht sie bei jeder Ausführung neu. Wer die
 Analyse ohne Refinitiv-Zugang nachvollziehen möchte, kann die
 gespeicherten Figuren in `thesis/figures/` einsehen oder eine kompatible CSV
 mit den Spalten `Date`, `Instrument`, `Log_Return` selbst bereitstellen.
-
-## Thesis
-
-Die Quarto-Quellen für die Bachelorarbeit liegen unter `thesis/`. Rendern via:
-
-```bash
-cd thesis && quarto render thesis.qmd
-```
-
-`thesis.qmd` bindet `src/welch/core.py` direkt als Listing in den Anhang ein.
