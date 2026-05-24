@@ -63,13 +63,12 @@ Bachelorarbeit dokumentierten Stichtag-Zeitraum 2000-01-01 bis 2026-04-02
 `data_pipeline.config` als `SAMPLE_START_DATE` und `SAMPLE_END_DATE` fixiert,
 damit Wiederholungsläufe denselben Zeitraum abfragen. Abweichende Zeiträume
 via `DATA_START_DATE` / `DATA_END_DATE` als Umgebungsvariable (Format
-`YYYY-MM-DD`). Für eine interaktive Variante des gleichen Ablaufs siehe
-`notebooks/01_data_acquisition.ipynb`.
+`YYYY-MM-DD`).
 
 > **Hinweis zur Reproduktion:** Da Vendor-Daten (LSEG) nachträglich revidiert
 > werden können, ist eine *bit-genaue* Wiederherstellung des Originalabzugs
 > nicht garantiert. Das Repository veröffentlicht die LSEG-Daten aus
-> Lizenzgründen nicht; Reproduzierbarkeit wird über die deterministische
+> Lizenzgründen nicht. Reproduzierbarkeit wird über die deterministische
 > Pipeline (`src/data_pipeline/`) und den fixierten Stichtag sichergestellt.
 
 `python -m welch` greift standardmässig auf die jüngste Datei
