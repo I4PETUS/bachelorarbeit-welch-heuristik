@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-04-03T19:20:53.577995",
+  "data_source": "LSEG Workspace (Refinitiv)",
+  "instruments": {
+    "SPI_TR": ".SSHI",
+    "Roche": "ROPC.S",
+    "UBS": "UBSG.S",
+    "Nestle": "NESN.S"
+  },
+  "fields": [
+    "TR.PriceClose.date",
+    "TR.PriceClose"
+  ],
+  "start_date": "2000-01-01",
+  "end_date": "2026-04-02T00:00:00",
+  "total_observations": 26395,
+  "observations_with_returns": 26391,
+  "return_type": "logarithmic",
+  "validation_results": {
+    "warnings_count": 2,
+    "errors_count": 0
+  },
+  "files": {
+    "prices": "sample_instruments_prices_2026-04-03.csv",
+    "returns": "sample_instruments_returns_2026-04-03.csv"
+  }
+}

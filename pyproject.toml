@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "welch-heuristik"
+version = "0.1.0"
+description = "Empirische Prüfung der Welch-Heuristik auf Schweizer Aktien-/Indexrenditen (BSc-Thesis)."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Marlon Chenevard" }]
+license = { text = "MIT" }
+dynamic = ["dependencies"]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["welch*", "data_pipeline*"]
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }

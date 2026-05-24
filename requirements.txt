@@ -1,0 +1,11 @@
+# Python-Abhängigkeiten für src/welch/ und src/data_pipeline/
+# Reproduzierbare Versionen (Thesis-Stand Mai 2026)
+# Python >= 3.10
+
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.12.0
+statsmodels==0.14.5
+matplotlib==3.10.6
+refinitiv-data==1.6.2
+python-dotenv==1.1.1

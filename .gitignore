@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+
+# IDE / OS
+.vscode/
+.windsurf/
+.claude/
+.DS_Store
+
+# Secrets
+.env
+
+# Data (Roh- und Stichprobendaten werden lokal regeneriert)
+data/raw/
+data/processed/*.csv
+data/processed/*.parquet
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Quarto
+/.quarto/
+**/*.quarto_ipynb
+
+# Root-level figures (lokal generiert, Duplikate von thesis/figures/)
+/figures/
+
+# Thesis (vollständige Quarto-Quellen, nur im privaten Archiv-Repo)
+/thesis/
+
+# Output-Ergebnisse (lokal regenerierbar)
+output/*.csv
+
+# IDE-Workspace-Einstellungen
+settings.json
+
