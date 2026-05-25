@@ -15,7 +15,7 @@ Blue Chips (Roche, UBS, Nestlé) für den Zeitraum 2000–2026.
 ├── src/
 │   ├── data_pipeline/    LSEG-Datenabfrage, Bereinigung, I/O
 │   └── welch/            Welch-Transformation, F1–F3, Bootstrap, Figuren
-├── data/processed/       Aufbereitete Renditedaten (gitignored)
+├── data/processed/       Renditedaten (gitignored)
 ├── output/               Ergebnis-CSVs (gitignored)
 ├── requirements.txt
 └── pyproject.toml
@@ -77,9 +77,6 @@ abweichende Eingabe wählen.
 
 ## Daten
 
-Die Rohdaten stammen aus dem **LSEG Workspace (Refinitiv)** und benötigen einen
+Die Rohdaten stammen aus **LSEG Workspace (Refinitiv)** und benötigen einen
 gültigen App-Key. Aus Lizenzgründen sind weder Roh- noch aufbereitete Daten im
-Repo eingecheckt; das Notebook bezieht sie bei jeder Ausführung neu. Wer die
-Analyse ohne Refinitiv-Zugang nachvollziehen möchte, kann die
-gespeicherten Figuren in `thesis/figures/` einsehen oder eine kompatible CSV
-mit den Spalten `Date`, `Instrument`, `Log_Return` selbst bereitstellen.
+Repo eingecheckt.
